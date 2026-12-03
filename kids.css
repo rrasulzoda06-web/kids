@@ -136,7 +136,6 @@ body{
     padding-top: 50px;
     padding-left: 150px;
     padding-right: 140px;
-    margin-bottom: 100px;
 }
 .c{
     display: flex;
@@ -152,6 +151,56 @@ body{
     color: gray;
     font-size: 15px;
 }
+.chor{
+    max-width: 1300px;
+    margin: auto;
+    padding-right: 50px;
+}
+.chor h1{
+    text-align: center;
+    width: 700px;
+    padding-left: 330px;
+}
+.da{
+    display: flex;
+    align-items: center;
+}
+.d1{
+    font-size: 20px;
+    padding-bottom: 50px;
+    line-height: 1.5;
+    width: 504px;
+}
+.db{
+    display: flex;
+    gap: 20px;
+    padding-bottom: 30px;
+    padding-right: 60px;
+    width: 500px;
+    color: gray;
+}
+.db1{
+    background-color: white;
+    padding: 20px 20px;
+    border-radius: 20px;
+    line-height: 1.5;
+    width: 200px;
+}
+.db2{
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 20px;
+    line-height: 1.5;
+    width: 200px;
+}
+.d3{
+    font-size: 20px;
+    line-height: 1.5;
+    padding-top: 30px;
+}
+
+
+
 
 
 
@@ -263,5 +312,63 @@ body{
     }
     .c p{
         font-size: 13px;
+    }
+    .chor {
+        width: 100%;
+        padding: 20px;
+        margin: 0;
+    }
+
+    .chor h1 {
+        width: 100%;
+        padding-left: 0;
+        font-size: 24px;
+        line-height: 1.5;
+        text-align: center;
+        margin-bottom: 14px;
+    }
+
+    .da {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+    .dd {
+        display: contents;
+    }
+    .d1 {
+        order: 1;
+        width: 100%;
+        font-size: 15px;
+        padding-bottom: 0;
+        text-align: center;
+    }
+    .d {
+        order: 2;
+        width: 100%;
+        text-align: center;
+    }
+    .d img {
+        width: 100%;
+    }
+    .db {
+        order: 3;
+        flex-direction: column;
+        width: 100%;
+        padding-right: 0;
+        padding-bottom: 0;
+        gap: 12px;
+    }
+    .db1,
+    .db2 {
+        width: 100%;
+        padding: 16px;
+        font-size: 14px;
+    }
+    .d3 {
+        order: 4;
+        width: 100%;
+        font-size: 15px;
+        text-align: center;
     }
 }
