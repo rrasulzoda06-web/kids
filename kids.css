@@ -238,6 +238,53 @@ body{
     align-items: center;
     padding-right: 60px;
 }
+.shash{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: auto;
+    padding-left: 150px;
+    padding-top: 50px;
+}
+.shash h1{
+    font-size: 31px;
+    padding-bottom: 20px;
+    line-height: 1.5;
+}
+.g{
+    padding-top: 100px;
+}
+.g1{
+    color: gray;
+    line-height: 1.5;
+    padding-bottom: 40px;
+    width: 550px;
+}
+.ga{
+    display: flex;
+    padding-bottom: 20px;
+    gap: 40px;
+    padding-top: 30px;
+}
+.ga1{
+    display: flex;
+    gap: 20px;
+}
+.ga2{
+    display: flex;
+    gap: 10px;
+}
+.ga p{
+    font-size: 15px;
+    line-height: 1.5;
+}
+.g2{
+    color: gray;
+    line-height: 1.5;
+    padding-top: 40px;
+    width: 440px;
+}
+
 
 
 
@@ -452,5 +499,46 @@ body{
     .ff p {
         font-size: 13px;
         line-height: 1.5;
+    }
+    .shash {
+        flex-direction: column;
+        width: 100%;
+        padding: 20px;
+        gap: 25px;
+    }
+    .g {
+        padding-top: 10px;
+        width: 100%;
+    }
+    .shash h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+    .g1 {
+        width: 100%;
+        text-align: center;
+        padding-bottom: 24px;
+    }
+    .ga {
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 0;
+        padding-bottom: 10px;
+    }
+    .ga1,  .ga2 {
+        align-items: center;
+        gap: 15px;
+    }
+    .ga1 img, .ga2 img {
+        width: 40px;
+    }
+    .g2 {
+        display: none;
+    }
+    .gg {
+        width: 100%;
+    }
+    .gg img {
+        width: 105.5%;
     }
 }
