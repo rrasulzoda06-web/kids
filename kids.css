@@ -198,7 +198,46 @@ body{
     line-height: 1.5;
     padding-top: 30px;
 }
-
+.panj{
+    max-width: 1300px;
+    margin: auto;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.f{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 60px;
+    padding-bottom: 50px;
+}
+.ff{
+    width: 330px;
+    text-align: center;
+    line-height: 1.5;
+    color: gray;
+}
+.panj h1{
+    font-size: 36px;
+    text-align: center;
+    padding-bottom: 20px;
+    line-height: 1.5;
+}
+.f1{
+    color: gray;
+    text-align: center;
+    line-height: 1.5;
+    padding-bottom: 80px;
+}
+.f2{
+    padding-bottom: 20px;
+}
+.fff{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 60px;
+}
 
 
 
@@ -370,5 +409,48 @@ body{
         width: 100%;
         font-size: 15px;
         text-align: center;
+    }
+    .panj {
+        width: 100%;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .panj h1, .f1 {
+        grid-column: 1 / -1;
+        width: 100%;
+        padding-bottom: 15px;
+        text-align: center;
+    }
+    .panj h1 {
+        font-size: 24px;
+    }
+    .f1 {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .f,.fff {
+        display: contents;
+    }
+    .ff {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: center;
+        gap: 10px;
+    }
+    .ff img, .f2 {
+        width: 100%;
+        max-width: 105px;
+        height: 90px;
+        padding-bottom: 0;
+        object-fit: contain;
+        display: block;
+    }
+    .ff p {
+        font-size: 13px;
+        line-height: 1.5;
     }
 }
