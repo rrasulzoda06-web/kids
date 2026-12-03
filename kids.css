@@ -513,6 +513,18 @@ body{
 .l3{
     line-height: 1.5;
 }
+.r{
+    background-color: #EF6A62;
+}
+.hh6{
+    background-color: #FFCF3C;
+    color: black;
+}
+.hh7{
+    font-weight: 800;
+    font-size: 48px;
+}
+
 
 
 
@@ -902,4 +914,21 @@ body{
     .l1{
         font-size: 15px;
     }
+   .hh7{
+    font-weight: 500;
+    padding: 0px 30px;
+    padding-bottom: 20px;
+    padding: 10px 40px;
+   }
+   .hh8{
+    font-size: 15px;
+    margin: 10px 10px 0px 10px;
+    line-height: 1.5;
+   }
+   .placeholder{
+    color: gray;
+   }
+   .hh9{
+    color: rgb(193, 187, 187);
+   }
 }
